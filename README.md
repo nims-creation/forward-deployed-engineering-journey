@@ -64,3 +64,7 @@ For each project or exercise, capture:
 Prefer small, finished experiments over large unfinished plans. Record decisions
 and outcomes alongside code so this repository shows not only what you built,
 but how you approached the problem.
+
+## Projects
+
+- [Netflix-style movie recommendations](projects/movie-recommender/README.md) — design sketch, sample catalog and build checklist.
