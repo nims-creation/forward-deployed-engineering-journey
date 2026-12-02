@@ -1,4 +1,4 @@
-# Forward-Deployed Engineering Journey
+# Forward-Deployed Engineering from scratch to advanced
 
 A practical learning journal for building the skills needed to work as a
 forward-deployed engineer: understanding customer problems, designing useful
